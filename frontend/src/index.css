@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .animate-scroll-bg {
+    animation: scrollBg 25s linear infinite;
+  }
+}
+
+@keyframes scrollBg {
+  0% {
+    background-position: 0px 0px;
+  }
+  100% {
+    /* Moving seamlessly across the canvas */
+    background-position: 48px 48px;
+  }
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    background-color: #080810;
+    min-height: 100%;
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .animate-logo-stroke {
+    /* Lowered to 160 to match the 36x36 viewBox perimeter */
+    stroke-dasharray: 160;
+    stroke-dashoffset: 160;
+    animation: drawStroke 2.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  .animate-logo-fill {
+    opacity: 0;
+    animation: fadeInFill 1.5s ease-in-out 1.8s forwards;
+  }
+}
+
+@keyframes drawStroke {
+  0% { stroke-dashoffset: 160; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@keyframes fadeInFill {
+  to { opacity: 1; }
+}

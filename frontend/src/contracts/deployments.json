@@ -1,0 +1,13 @@
+{
+  "network": {
+    "name": "arbitrumSepolia",
+    "chainId": "421614"
+  },
+  "contracts": {
+    "ConfidentialUSDC": "0xde01D7946Cd493E3A9A124D07c21d5C30834c328",
+    "SchoolFactory": "0xE35b51663aF98c4b9d941dFBb0498Ec982307671",
+    "USDC": "0x75faf114eafb1BDbe2F0316DF893fd58CE46AA4d"
+  },
+  "deployedAt": "2026-05-30T08:08:27.452Z",
+  "deployedBy": "0x248Ad3ad0c18960648f557c567A5D652Bf34B988"
+}
